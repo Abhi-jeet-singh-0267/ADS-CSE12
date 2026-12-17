@@ -1,24 +1,19 @@
 #include <bits/stdc++.h>
 #include<stack>
 using namespace std;
-
 int precedence(char op){
     if(op=='+' || op=='-') return 1;
     if(op=='*' || op=='/') return 2;
     if(op=='^') return 3;
     return 0;
 }
-
 bool isRightAssociative(char op){
     return op=='^';
 }
-
 int main() {
     string Q,P;
     cout<<" Enter Infix expression"<<endl;
-    cin>>Q;
-    
-    
+    cin>>Q;   
     stack<char> S;
     for(int i=0;i<Q.length();i++){
         char ch = Q[i];
@@ -53,7 +48,6 @@ int main() {
         P=P+S.top();
         S.pop();
     }
-    
     cout<<"Postfix expression: "<<P<<endl;
     
     return 0;
