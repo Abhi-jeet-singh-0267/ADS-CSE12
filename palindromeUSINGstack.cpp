@@ -1,5 +1,5 @@
 // Program to check that if the given no is palindrome using stack.
-
+// PROGRAM
 #include <iostream>
 #include <stack>
 using namespace std;
