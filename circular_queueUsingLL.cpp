@@ -1,19 +1,14 @@
 #include <stdio.h>
 #include <stdlib.h>
-
 struct Node {
     int data;
     struct Node *next;
 };
-
 struct Node *front = NULL;
 struct Node *rear = NULL;
-
-// Insert an element
 void enqueue(int value) {
     struct Node *newNode =
         (struct Node *)malloc(sizeof(struct Node));
-
     newNode->data = value;
 
     // First node
