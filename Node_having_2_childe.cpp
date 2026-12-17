@@ -1,4 +1,5 @@
 // WAP to find count of nodes having 2 child.
+// Program and all
 #include<iostream>
 using namespace std;
 template<typename type>
