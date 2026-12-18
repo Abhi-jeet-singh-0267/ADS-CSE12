@@ -1,4 +1,5 @@
 // program for finding factorial of a given no. using recurision
+// Program
 #include <iostream>
 using namespace std;
 int factorial(int n){
