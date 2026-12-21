@@ -1,5 +1,5 @@
 // program for finding GCD of two number usig recursion
-
+// program
 #include <iostream>
 using namespace std;
 int gcd(int a, int b){
