@@ -1,3 +1,4 @@
+// Program
 #include <iostream>
 using namespace std;
 void merge(int arr[], int left, int mid, int right){
